@@ -1,0 +1,120 @@
+/*этап1*/
+.hide{  
+    display: none;
+}
+
+.first-stage-visible{
+    display: block;
+    width: 100%;
+    height: 100vh;
+    background-color: aqua;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/*этап2*/
+.second-stage-visible{
+    display: block;
+    width: 100%;
+    height: 100vh;
+    background-color: pink;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-around;
+}
+
+/*этап3*/
+.third-stage-visible{
+    display: block;
+    width: 100%;
+    height: 100vh;
+    background-color: darkseagreen;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cats{
+    margin-top: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/*этап4*/
+.fourth-stage-visible{
+    display: block;
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(143, 171, 188);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.apple-green{
+    background-color: green;
+}
+
+.banana-green{
+    background-color: green;
+}
+
+.watermelon-green{
+    background-color: red;
+}
+
+.tomato-green{
+    background-color: red;
+}
+
+.carrot-green{
+    background-color: red;
+}
+
+.next-btn{
+    display: block;
+}
+
+
+/*этап5*/
+
+.fifth-stage-visible{
+    display: block;
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(143, 171, 188);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#string{
+    display: grid;
+    grid-template-columns: repeat(3,2 fr);
+}
+
+.next-btn{
+    display: block;
+}
+
+.find-green-btn{
+    background-color: green;
+}
+
+.find-red-btn{
+    background-color: red;
+}
+
+.find-yellow-btn{
+    background-color: yellow;
+}
+
+/* 
+
+.rob{
+    padding-bottom: 900px;
+} */
+
